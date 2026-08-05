@@ -44,10 +44,10 @@
 
 ```rust
 struct Vishnu {
-    role:         &["B.Tech CSE (AI CoE)",
+    role:         &["B.E CSE (AI CoE)",
                     "UI/UX Developer",
                     "Web3 Builder"],
-    education:    "B.Tech Computer Science — AI Center of Excellence · CIT (2023–2027) · CGPA 7.4↑",
+    education:    "B.E Computer Science — AI Center of Excellence · CIT (2023–2027) · CGPA 7.4↑",
     location:     "Chennai, Tamil Nadu · India",
     experience:   "UI/UX Internship @ Revature (May–July 2025) · 30 days",
     interests:    ["AI/ML Agents", "Web3 × DeFi", "Competitive Programming", 
@@ -241,7 +241,7 @@ struct Vishnu {
 
 ## `$  cat /etc/journey`
 
-Second-year B.Tech Computer Science student specializing in **AI Center of Excellence** at Chennai Institute of Technology. 
+Second-year B.E Computer Science student specializing in **AI Center of Excellence** at Chennai Institute of Technology. 
 
 **Current Focus:**
 - Building Web3 protocols (EvoArena adaptive liquidity, LendLoop rental platform)
