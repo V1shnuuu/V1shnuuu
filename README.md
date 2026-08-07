@@ -16,8 +16,6 @@
   &nbsp;
   <img src="https://img.shields.io/badge/LeetCode-500%2B-c084fc?style=for-the-badge&labelColor=1f1233"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/CGPA-7.4-a78bfa?style=for-the-badge&labelColor=1f1233"/>
-  &nbsp;
 <img src="https://img.shields.io/badge/Year-3rd%20B.E-c084fc?style=for-the-badge&labelColor=1f1233"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Age-19-d8b4fe?style=for-the-badge&labelColor=1f1233"/>
