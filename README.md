@@ -121,54 +121,58 @@ struct Vishnu {
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ EvoArena
-> AI-powered adaptive liquidity protocol on BNB Chain. Dynamic fee adjustment, machine learning-driven market making, real-time liquidation prevention.
+### 📊 [DuePilot](https://github.com/V1shnuuu/DuePilot)
+> A collections sandbox for small businesses. Ranks invoices using payment history, explains why they’re flagged, and cancels pending reminders after a simulated payment.
 
-`BNB Chain` `Solidity` `Python` `PyTorch` `Next.js`
+`TypeScript` `Node.js` `SQLite`
 
-</td>
-<td width="50%" valign="top">
-
-### 🏠 LendLoop
-> Web3 rental platform with Aadhaar-based identity verification. Trustless escrow, smart contract arbitration, reputation system.
-
-`Solidity` `Ethers.js` `Next.js` `PostgreSQL` `Web3`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎭 National Mime Script
-> 20-minute competitive performance script. Directed mime productions at IIT Madras Saarang. Competing at national level.
-
-`Performance Art` `Direction` `Choreography`
+[Rehearsal walkthrough](https://github.com/V1shnuuu/DuePilot/blob/main/submission/rehearsal.md)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎨 UI/UX Portfolio
-> 30-day Revature internship output. Figma design systems, component libraries, user-centered design patterns, responsive prototypes.
+### 💸 [Tuladhara](https://github.com/V1shnuuu/Tuladhara)
+> USDC-to-Thai-baht remittance on Stellar testnet. Senders set an acceptable spread; the contract rejects worse offers. Thai baht payouts are simulated.
 
-`Figma` `React` `TailwindCSS` `Design Systems`
+`React` `TypeScript` `Rust / Soroban`
+
+[Live testnet demo](https://tuladhara.vercel.app/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💡 AI Agent Systems
-> Exploring autonomous agents, multi-agent coordination, reinforcement learning. Building with PyTorch + Python.
+### 🧪 [Fever Oracle](https://github.com/V1shnuuu/Fever_Oracle)
+> An outbreak-monitoring prototype combining alert signals and patient-risk scores in one dashboard. Top 15 at the Micro Labs Fever Hackathon.
 
-`Python` `PyTorch` `AI Agents` `RL`
+`Python` `Flask` `Kafka` `React`
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 Full-Stack Applications
-> Next.js + React frontends, Node.js/FastAPI backends, PostgreSQL/MongoDB databases. Deployed on Vercel & Netlify.
+### ⚡ [EvoArena](https://github.com/V1shnuuu/EvoArena)
+> A BNB Chain prototype where off-chain agents propose market-making changes. Smart contracts enforce limits and cooldowns, and strategy decisions are logged for review.
 
-`Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB`
+`Next.js` `Node.js` `Solidity` `BNB Chain`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🦷 [Dental Appointment SaaS](https://github.com/V1shnuuu/Dental-Appointment)
+> A full-stack dental booking app with patient intake, appointment scheduling, and separate patient, dentist, and admin dashboards.
+
+`Next.js` `React` `TypeScript` `Prisma`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 [LendLoop](https://github.com/V1shnuuu/Lend-Loop)
+> A Web3 rental prototype that explores escrow for rental agreements.
+
+`Web3` `Escrow`
 
 </td>
 </tr>
