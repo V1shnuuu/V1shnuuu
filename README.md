@@ -4,7 +4,7 @@
 
 **AI + Web3 Builder · Competitive Programmer · Mime Director**
 
-500+ LeetCode Problems Solved | AI-Powered Adaptive Liquidity Protocol (BNB Chain) | Web3 Rental Platform | UI/UX Internship @ Revature
+500+ LeetCode Problems Solved | AI-Powered Adaptive Liquidity Protocol (BNB Chain) | Web3 Rental Platform | Co-founder at Verix AI | Former Intern at iCon Studio (Egypt) & Revature
 
 </div>
 
@@ -45,9 +45,9 @@ struct Vishnu {
     role:         &["B.E CSE (AI CoE)",
                     "UI/UX Developer",
                     "Web3 Builder"],
-    education:    "B.E Computer Science — AI Center of Excellence · CIT (2023–2027) · CGPA 7.4↑",
+    education:    "B.E Computer Science — AI Center of Excellence · CIT (2024–Apr 2028, expected)",
     location:     "Chennai, Tamil Nadu · India",
-    experience:   "UI/UX Internship @ Revature (May–July 2025) · 30 days",
+    experience:   "iCon Studio, Egypt (AR/VR and full-stack, Sep–Oct 2026); Revature, Chennai (UI/UX, May–Jun 2025)",
     interests:    ["AI/ML Agents", "Web3 × DeFi", "Competitive Programming", 
                    "Performance Arts · Mime Direction", "IPL · Cricket"],
     aesthetics:   "Old Money · Cinematic · 90s Vintage · Pinterest-Inspired",
@@ -55,7 +55,7 @@ struct Vishnu {
                    "LendLoop (Web3 Rental)",
                    "National-Level Mime Script (20 minutes)"],
     competitive: {
-        leetcode:  "250+ problems solved · CodeChef active",
+        leetcode:  "LeetCode practice · CodeChef active",
         mindset:   "Structured productivity · Channeling overthinking into creativity",
     },
     status:       "open_to_collabs(domain: Web3 | AI Agents | UI/UX | Full-Stack)",
@@ -212,14 +212,14 @@ struct Vishnu {
 ║  🎯  Competitive Programming Focus (DP, Graphs, Strings)            ║
 ║  ⭐  IIT Madras Saarang — Mime Director (2024)                      ║
 ║  🏅  National-Level Mime Competition Preparation (2026)             ║
-║  📊  Consistent CGPA Improvement (7.4 current, tracking upward)     ║
 ╠══════════════════════════════════════════════════════════════════════╣
 ║                   PROFESSIONAL EXPERIENCE                           ║
 ╠══════════════════════════════════════════════════════════════════════╣
-║  💼  UI/UX Internship @ Revature (May–July 2025)                    ║
+║  💼  iCon Studio, Egypt · AR/VR & Full-Stack (Sep–Oct 2026)          ║
+║  💼  Revature, Chennai · UI/UX (May–Jun 2025)                        ║
 ║        Figma design patterns · Component libraries                  ║
 ║        30-day intensive program · Portfolio-ready output            ║
-║  🔍  Actively pursuing internships (May–June 2026)                  ║
+║  🔍  Open to software engineering and applied AI internships        ║
 ╠══════════════════════════════════════════════════════════════════════╣
 ║                     TECHNICAL SKILLS                                ║
 ╠══════════════════════════════════════════════════════════════════════╣
@@ -239,17 +239,17 @@ struct Vishnu {
 
 ## `$  cat /etc/journey`
 
-Second-year B.E Computer Science student specializing in **AI Center of Excellence** at Chennai Institute of Technology. 
+Third-year B.E. Computer Science & Engineering student at Chennai Institute of Technology, graduating in **April 2028** (expected). 
 
 **Current Focus:**
-- Building Web3 protocols (EvoArena adaptive liquidity, LendLoop rental platform)
-- Solving competitive programming challenges (250+ LeetCode problems)
+- Building AI and Web3 prototypes: [Tuladhara](https://github.com/V1shnuuu/Tuladhara) (Stellar testnet remittance), [Fever Oracle](https://github.com/V1shnuuu/Fever_Oracle) (outbreak monitoring; Micro Labs Hackathon Top 15), EvoArena and LendLoop
+- Solving competitive programming challenges on LeetCode
 - Preparing for national-level mime competition (20-minute script)
-- Securing summer 2026 UI/UX internship
+- Open to software engineering and applied AI internships
 
 **Growth Trajectory:**
 - Started with foundational CS coursework, now diving deep into AI/ML and blockchain
-- Completed 30-day professional UI/UX internship, expanding into full-stack development
+- Started in UI/UX at Revature, then worked on AR/VR and full-stack development at iCon Studio in Egypt
 - Balanced technical pursuits with passion for performance arts and competitive programming
 - Channeling natural tendency toward overthinking into structured, creative problem-solving
 
@@ -261,7 +261,7 @@ Second-year B.E Computer Science student specializing in **AI Center of Excellen
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2d1b4e)](https://linkedin.com/in/vishnu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2d1b4e)](https://www.linkedin.com/in/thevishnupriyan/)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-c084fc?style=for-the-badge&logo=github&logoColor=white&labelColor=3d2463)](https://github.com/V1shnuuu)
 &nbsp;
@@ -269,7 +269,7 @@ Second-year B.E Computer Science student specializing in **AI Center of Excellen
 &nbsp;
 [![Twitter](https://img.shields.io/badge/Twitter-a78bfa?style=for-the-badge&logo=x&logoColor=white&labelColor=2d1b4e)](https://x.com)
 &nbsp;
-[![Gmail](https://img.shields.io/badge/Email-c084fc?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3d2463)](mailto:your.email@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-c084fc?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3d2463)](mailto:vishnupriyan.dev@gmail.com)
 
 </div>
 
