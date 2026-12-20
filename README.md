@@ -1,285 +1,44 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/reboot-reality.svg" width="920" alt="Reboot Reality: a field manual for building software. Original contour-map artwork in midnight ink and electric lime." />
+</p>
 
-# Vishnu
+# Vishnu Priyan
 
-**AI + Web3 Builder · Competitive Programmer · Mime Director**
+**I build software that makes hard decisions easier to see.** A family should see the true exchange rate before sending money. A public-health team should see the signal behind an alert. Those are the kinds of details I like building for.
 
-500+ LeetCode Problems Solved | AI-Powered Adaptive Liquidity Protocol (BNB Chain) | Web3 Rental Platform | UI/UX Internship @ Revature
+`Chennai, India` · `B.E. Computer Science & Engineering, CIT · 2028` · `Co-founder, Verix AI`
 
-</div>
-
-<br/>
-
-<!-- TOP BADGES — Purple dark theme -->
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=V1shnuuu&style=for-the-badge&color=c084fc&labelColor=1f1233"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/LeetCode-500%2B-c084fc?style=for-the-badge&labelColor=1f1233"/>
-  &nbsp;
-<img src="https://img.shields.io/badge/Year-3rd%20B.E-c084fc?style=for-the-badge&labelColor=1f1233"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Age-19-d8b4fe?style=for-the-badge&labelColor=1f1233"/>
-</div>
-
-<br/>
-
-<!-- SOCIALS — Purple dark theme buttons -->
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2d1b4e)](https://www.linkedin.com/in/thevishnupriyan/)
-[![GitHub](https://img.shields.io/badge/GitHub-c084fc?style=for-the-badge&logo=github&logoColor=white&labelColor=3d2463)](https://github.com/V1shnuuu)
-[![LeetCode](https://img.shields.io/badge/LeetCode-a78bfa?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=2d1b4e)](https://leetcode.com/u/V1shnuuu/)
-[![Twitter](https://img.shields.io/badge/Twitter-a78bfa?style=for-the-badge&logo=x&logoColor=white&labelColor=2d1b4e)](https://x.com/Vishnu_gleam)
-[![Gmail](https://img.shields.io/badge/Email-c084fc?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3d2463)](mailto:vishnupriyan.dev@gmail.com)
-
-</div>
-
-<br/>
+[LinkedIn ↗](https://www.linkedin.com/in/thevishnupriyan/) · [All repositories ↗](https://github.com/V1shnuuu?tab=repositories)
 
 ---
 
-## `$  cat /etc/vishnu`
+## 01 / Selected builds
 
-```rust
-struct Vishnu {
-    role:         &["B.E CSE (AI CoE)",
-                    "UI/UX Developer",
-                    "Web3 Builder"],
-    education:    "B.E Computer Science — AI Center of Excellence · CIT (2023–2027) · CGPA 7.4↑",
-    location:     "Chennai, Tamil Nadu · India",
-    experience:   "UI/UX Internship @ Revature (May–July 2025) · 30 days",
-    interests:    ["AI/ML Agents", "Web3 × DeFi", "Competitive Programming", 
-                   "Performance Arts · Mime Direction", "IPL · Cricket"],
-    aesthetics:   "Old Money · Cinematic · 90s Vintage · Pinterest-Inspired",
-    building:     ["EvoArena (BNB Chain · Adaptive Liquidity Protocol)",
-                   "LendLoop (Web3 Rental)",
-                   "National-Level Mime Script (20 minutes)"],
-    competitive: {
-        leetcode:  "250+ problems solved · CodeChef active",
-        mindset:   "Structured productivity · Channeling overthinking into creativity",
-    },
-    status:       "open_to_collabs(domain: Web3 | AI Agents | UI/UX | Full-Stack)",
-}
-```
+### 001 · [Tuladhara](https://github.com/V1shnuuu/Tuladhara): Show the rate before the money moves
 
-<br/>
+A USDC-to-Thai-baht remittance prototype on Stellar **testnet**. The sender sets the worst spread they’ll accept; the contract rejects worse offers. Each completed transfer leaves a public receipt. **The baht payout is simulated.**
+
+`React` `TypeScript` `Rust / Soroban`  
+[Try the demo ↗](https://tuladhara.vercel.app/) · [Watch a transfer ↗](https://youtu.be/zOD0Uz90a98)
+
+### 002 · [Fever Oracle](https://github.com/V1shnuuu/Fever_Oracle): Turn scattered signals into a warning
+
+A team prototype that brings outbreak indicators and patient-risk scores into one dashboard. It can run on sample data for demos. **Top 15 at the Micro Labs Fever Hackathon.**
+
+`Python` `Flask` `Kafka` `React`
+
+### 003 · [EvoArena](https://github.com/V1shnuuu/EvoArena): Put guardrails around an adaptive market
+
+A BNB Chain hackathon prototype where off-chain agents propose market-making adjustments. The contracts enforce bounds and cooldowns, and the project records strategy decisions for review.
+
+`Next.js` `Node.js` `Solidity` `BNB Greenfield`
 
 ---
 
-## `$  ls ./tech_stack`
+## 02 / Off the repo
 
-<details open>
-<summary><b>🤖 AI / ML / Full-Stack</b></summary>
-<br/>
+- **iCon Studio, Egypt:** Worked on AR/VR and full-stack development, including a multilingual tutoring prototype and its student and admin dashboards.
+- **Revature, Chennai:** Worked on UI/UX, from Figma prototypes to responsive interfaces.
+- **Outside software:** I direct mime. It’s good practice for making an idea clear without explaining it.
 
-![Python](https://img.shields.io/badge/Python-1f1233?style=for-the-badge&logo=python&logoColor=c084fc)
-![PyTorch](https://img.shields.io/badge/PyTorch-1f1233?style=for-the-badge&logo=pytorch&logoColor=c084fc)
-![Next.js](https://img.shields.io/badge/Next.js-1f1233?style=for-the-badge&logo=next.js&logoColor=c084fc)
-![React](https://img.shields.io/badge/React-1f1233?style=for-the-badge&logo=react&logoColor=c084fc)
-![TypeScript](https://img.shields.io/badge/TypeScript-1f1233?style=for-the-badge&logo=typescript&logoColor=c084fc)
-![Figma](https://img.shields.io/badge/Figma-1f1233?style=for-the-badge&logo=figma&logoColor=c084fc)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-1f1233?style=for-the-badge&logo=tailwindcss&logoColor=c084fc)
-
-</details>
-
-<details open>
-<summary><b>⛓️ Web3 / Blockchain</b></summary>
-<br/>
-
-![Solidity](https://img.shields.io/badge/Solidity-1f1233?style=for-the-badge&logo=solidity&logoColor=d8b4fe)
-![BNB%20Chain](https://img.shields.io/badge/BNB%20Chain-1f1233?style=for-the-badge&logo=binance&logoColor=d8b4fe)
-![Ethereum](https://img.shields.io/badge/Ethereum-1f1233?style=for-the-badge&logo=ethereum&logoColor=d8b4fe)
-![Hardhat](https://img.shields.io/badge/Hardhat-1f1233?style=for-the-badge&logo=ethereum&logoColor=d8b4fe)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-1f1233?style=for-the-badge&logo=ethereum&logoColor=d8b4fe)
-![wagmi](https://img.shields.io/badge/wagmi-1f1233?style=for-the-badge&logo=react&logoColor=d8b4fe)
-![Web3.js](https://img.shields.io/badge/Web3.js-1f1233?style=for-the-badge&logo=web3.js&logoColor=d8b4fe)
-
-</details>
-
-<details open>
-<summary><b>🛠️ Backend / Database / Dev Tools</b></summary>
-<br/>
-
-![Node.js](https://img.shields.io/badge/Node.js-1f1233?style=for-the-badge&logo=node.js&logoColor=e9d5ff)
-![FastAPI](https://img.shields.io/badge/FastAPI-1f1233?style=for-the-badge&logo=fastapi&logoColor=e9d5ff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f1233?style=for-the-badge&logo=postgresql&logoColor=e9d5ff)
-![MongoDB](https://img.shields.io/badge/MongoDB-1f1233?style=for-the-badge&logo=mongodb&logoColor=e9d5ff)
-![Git](https://img.shields.io/badge/Git-1f1233?style=for-the-badge&logo=git&logoColor=e9d5ff)
-![GitHub](https://img.shields.io/badge/GitHub-1f1233?style=for-the-badge&logo=github&logoColor=e9d5ff)
-![Vercel](https://img.shields.io/badge/Vercel-1f1233?style=for-the-badge&logo=vercel&logoColor=e9d5ff)
-![Netlify](https://img.shields.io/badge/Netlify-1f1233?style=for-the-badge&logo=netlify&logoColor=e9d5ff)
-
-</details>
-
-<br/>
-
----
-
-## `$  cat projects.md`
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ EvoArena
-> AI-powered adaptive liquidity protocol on BNB Chain. Dynamic fee adjustment, machine learning-driven market making, real-time liquidation prevention.
-
-`BNB Chain` `Solidity` `Python` `PyTorch` `Next.js`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 LendLoop
-> Web3 rental platform with Aadhaar-based identity verification. Trustless escrow, smart contract arbitration, reputation system.
-
-`Solidity` `Ethers.js` `Next.js` `PostgreSQL` `Web3`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎭 National Mime Script
-> 20-minute competitive performance script. Directed mime productions at IIT Madras Saarang. Competing at national level.
-
-`Performance Art` `Direction` `Choreography`
-
-</td>
-<td width="50%" valign="top">
-
-### 🎨 UI/UX Portfolio
-> 30-day Revature internship output. Figma design systems, component libraries, user-centered design patterns, responsive prototypes.
-
-`Figma` `React` `TailwindCSS` `Design Systems`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💡 AI Agent Systems
-> Exploring autonomous agents, multi-agent coordination, reinforcement learning. Building with PyTorch + Python.
-
-`Python` `PyTorch` `AI Agents` `RL`
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Full-Stack Applications
-> Next.js + React frontends, Node.js/FastAPI backends, PostgreSQL/MongoDB databases. Deployed on Vercel & Netlify.
-
-`Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-## `$  git log --oneline --graph`
-
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=V1shnuuu&show_icons=true&count_private=true&hide_border=true&bg_color=1f1233&title_color=c084fc&icon_color=a78bfa&text_color=e9d5ff&ring_color=a78bfa"/>
-  &nbsp;
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=V1shnuuu&layout=compact&hide_border=true&bg_color=1f1233&title_color=c084fc&text_color=e9d5ff&langs_count=8&hide=html,css"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=V1shnuuu&hide_border=true&background=1f1233&ring=c084fc&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=d8b4fe&dates=2d1b4e&currStreakNum=e9d5ff&sideNums=e9d5ff"/>
-</div>
-
-<br/>
-
-<!-- ACTIVITY GRAPH -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=V1shnuuu&bg_color=1f1233&color=c084fc&line=a78bfa&point=d8b4fe&area=true&area_color=a78bfa&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
-</div>
-
-<br/>
-
----
-
-## `$  ./achievements --verbose`
-
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║              COMPETITIVE PROGRAMMING & ACHIEVEMENTS                 ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  🏆  500+ LeetCode Problems Solved                                  ║
-║  💻  Active CodeChef Competitor                                     ║
-║  🎯  Competitive Programming Focus (DP, Graphs, Strings)            ║
-║  ⭐  IIT Madras Saarang — Mime Director (2024)                      ║
-║  🏅  National-Level Mime Competition Preparation (2026)             ║
-║  📊  Consistent CGPA Improvement (7.4 current, tracking upward)     ║
-╠══════════════════════════════════════════════════════════════════════╣
-║                   PROFESSIONAL EXPERIENCE                           ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  💼  UI/UX Internship @ Revature (May–July 2025)                    ║
-║        Figma design patterns · Component libraries                  ║
-║        30-day intensive program · Portfolio-ready output            ║
-║  🔍  Actively pursuing internships (May–June 2026)                  ║
-╠══════════════════════════════════════════════════════════════════════╣
-║                     TECHNICAL SKILLS                                ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  🤖  AI/ML Stack: Python, PyTorch, Machine Learning Agents          ║
-║  ⛓️   Web3: Solidity, BNB Chain, Ethers.js, Hardhat                 ║
-║  🖥️   Frontend: Next.js, React, TypeScript, Figma, TailwindCSS      ║
-║  🔧  Backend: Node.js, FastAPI, PostgreSQL, MongoDB                ║
-║  🎨  Design: UI/UX principles, Responsive Design, Design Systems   ║
-╚══════════════════════════════════════════════════════════════════════╝
-
-              🎭 Mime Director · 🏋️ Fitness Enthusiast · 🎵 Tamil Music Lover
-```
-
-<br/>
-
----
-
-## `$  cat /etc/journey`
-
-Second-year B.E Computer Science student specializing in **AI Center of Excellence** at Chennai Institute of Technology. 
-
-**Current Focus:**
-- Building Web3 protocols (EvoArena adaptive liquidity, LendLoop rental platform)
-- Solving competitive programming challenges (250+ LeetCode problems)
-- Preparing for national-level mime competition (20-minute script)
-- Securing summer 2026 UI/UX internship
-
-**Growth Trajectory:**
-- Started with foundational CS coursework, now diving deep into AI/ML and blockchain
-- Completed 30-day professional UI/UX internship, expanding into full-stack development
-- Balanced technical pursuits with passion for performance arts and competitive programming
-- Channeling natural tendency toward overthinking into structured, creative problem-solving
-
-<br/>
-
----
-
-## `$  cat /etc/contact`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-a78bfa?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=2d1b4e)](https://linkedin.com/in/vishnu)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-c084fc?style=for-the-badge&logo=github&logoColor=white&labelColor=3d2463)](https://github.com/V1shnuuu)
-&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-a78bfa?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=2d1b4e)](https://leetcode.com)
-&nbsp;
-[![Twitter](https://img.shields.io/badge/Twitter-a78bfa?style=for-the-badge&logo=x&logoColor=white&labelColor=2d1b4e)](https://x.com)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Email-c084fc?style=for-the-badge&logo=gmail&logoColor=white&labelColor=3d2463)](mailto:your.email@gmail.com)
-
-</div>
-
-<div align="center">
-  <sub>⚡ Always open to collaborations in <b>Web3 × AI × UI/UX × Full-Stack</b> — let's build something cinematic.</sub>
-</div>
-
-<br/>
-
-<!-- FOOTER — Purple gradient -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b4e,50:3d2463,100:5a3a7d&height=120&section=footer&animation=fadeIn" width="100%"/>
-</div>
+**Open to software engineering and applied AI internships.** [Say hello on LinkedIn ↗](https://www.linkedin.com/in/thevishnupriyan/).
