@@ -234,7 +234,7 @@ struct Vishnu {
 </td></tr>
 </table>
 
-<p align="center">🎭 Mime Director · 🏋️ Fitness Enthusiast · 🎵 Tamil Music Lover</p>
+<p align="center">🎭 Mime Director · 🏋️ Fitness Enthusiast</p>
 
 <br/>
 
