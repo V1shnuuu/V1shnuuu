@@ -207,35 +207,34 @@ struct Vishnu {
 
 ## `$  ./achievements --verbose`
 
-```
-╔══════════════════════════════════════════════════════════════════════╗
-║              COMPETITIVE PROGRAMMING & ACHIEVEMENTS                 ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  🏆  500+ LeetCode Problems Solved                                  ║
-║  💻  Active CodeChef Competitor                                     ║
-║  🎯  Competitive Programming Focus (DP, Graphs, Strings)            ║
-║  ⭐  IIT Madras Saarang — Mime Director (2024)                      ║
-║  🏅  National-Level Mime Competition Preparation (2026)             ║
-╠══════════════════════════════════════════════════════════════════════╣
-║                   PROFESSIONAL EXPERIENCE                           ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  💼  iCon Studio, Egypt · AR/VR & Full-Stack (Sep–Oct 2026)          ║
-║  💼  Revature, Chennai · UI/UX (May–Jun 2025)                        ║
-║        Figma design patterns · Component libraries                  ║
-║        30-day intensive program · Portfolio-ready output            ║
-║  🔍  Open to software engineering and applied AI internships        ║
-╠══════════════════════════════════════════════════════════════════════╣
-║                     TECHNICAL SKILLS                                ║
-╠══════════════════════════════════════════════════════════════════════╣
-║  🤖  AI/ML Stack: Python, PyTorch, Machine Learning Agents          ║
-║  ⛓️   Web3: Solidity, BNB Chain, Ethers.js, Hardhat                 ║
-║  🖥️   Frontend: Next.js, React, TypeScript, Figma, TailwindCSS      ║
-║  🔧  Backend: Node.js, FastAPI, PostgreSQL, MongoDB                ║
-║  🎨  Design: UI/UX principles, Responsive Design, Design Systems   ║
-╚══════════════════════════════════════════════════════════════════════╝
+<table>
+<tr><th align="center"><code>COMPETITIVE PROGRAMMING &amp; ACHIEVEMENTS</code></th></tr>
+<tr><td width="800">
+<code>🏆  500+ LeetCode Problems Solved</code><br />
+<code>💻  Active CodeChef Competitor</code><br />
+<code>🎯  Competitive Programming Focus (DP, Graphs, Strings)</code><br />
+<code>⭐  IIT Madras Saarang — Mime Director (2024)</code><br />
+<code>🏅  National-Level Mime Competition Preparation (2026)</code>
+</td></tr>
+<tr><th align="center"><code>PROFESSIONAL EXPERIENCE</code></th></tr>
+<tr><td width="800">
+<code>💼  iCon Studio, Egypt · AR/VR &amp; Full-Stack (Sep–Oct 2026)</code><br />
+<code>💼  Revature, Chennai · UI/UX (May–Jun 2025)</code><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>Figma design patterns · Component libraries</code><br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>30-day intensive program · Portfolio-ready output</code><br />
+<code>🔍  Open to software engineering and applied AI internships</code>
+</td></tr>
+<tr><th align="center"><code>TECHNICAL SKILLS</code></th></tr>
+<tr><td width="800">
+<code>🤖  AI/ML Stack: Python, PyTorch, Machine Learning Agents</code><br />
+<code>⛓️   Web3: Solidity, BNB Chain, Ethers.js, Hardhat</code><br />
+<code>🖥️   Frontend: Next.js, React, TypeScript, Figma, TailwindCSS</code><br />
+<code>🔧  Backend: Node.js, FastAPI, PostgreSQL, MongoDB</code><br />
+<code>🎨  Design: UI/UX principles, Responsive Design, Design Systems</code> &nbsp;<img src="https://img.shields.io/badge/Figma-1f1233?style=for-the-badge&amp;logo=figma&amp;logoColor=c084fc" height="18" alt="Figma logo" />
+</td></tr>
+</table>
 
-              🎭 Mime Director · 🏋️ Fitness Enthusiast · 🎵 Tamil Music Lover
-```
+<p align="center">🎭 Mime Director · 🏋️ Fitness Enthusiast · 🎵 Tamil Music Lover</p>
 
 <br/>
 
