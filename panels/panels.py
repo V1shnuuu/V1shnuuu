@@ -45,6 +45,32 @@ def hero(narrow):
     return panel
 
 
+def office(narrow):
+    """The door to the website. The whole panel is a link."""
+    title, line = "Step inside the office", "It's a real 3D room. Look around, open a case and play with the evidence."
+    width, height = (NARROW, 420) if narrow else (WIDE, 400)
+    panel = Panel(width, height, f"{title}. {line} Opens the interactive website.")
+    if narrow:
+        panel.image("office", 0, 0, 440, 262, (0.5, 0.6), 1.25)
+        fade(panel, "floor", 0, 440, 90, [(0, INK, 0), (1, INK, 1)], 173, True)
+        x, y = 24, 290
+        panel.text(x, y, title, 31, "deco")
+        y = panel.paragraph(x, y + 28, line, 15.5, 392, fill="#d5c8ee", leading=1.4)
+    else:
+        panel.image("office", 0, 0, 846, 400, quality=84)
+        fade(panel, "floor", 0, 846, 210, [(0, INK, 0), (.75, INK, .92), (1, INK, .96)], 190, True)
+        x, y = 38, 326
+        panel.text(x, y, title, 40, "deco")
+        panel.text(x, y + 32, line, 15.5, "body", "#d9cdf0")
+    wide = 172
+    left, top = (x, y - 4) if narrow else (width - 38 - wide, 316)
+    panel.style(f"@keyframes glint{{0%,55%{{transform:translateX(-60px)}}100%{{transform:translateX({wide + 40}px)}}}}.glint{{animation:glint 3.600s ease-in-out infinite}}")
+    panel.gradient("shine", [(0, "#fff", 0), (.5, "#fff", .45), (1, "#fff", 0)])
+    panel.add(f'<svg x="{left}" y="{top}" width="{wide}" height="46"><rect width="{wide}" height="46" rx="11" fill="#7c3aed"/><path class="glint" d="M18 0h26L26 46H0z" fill="url(#shine)"/><rect x=".75" y=".75" width="{wide - 1.5}" height="44.500" rx="10.500" fill="none" stroke="#b388ff" stroke-width="1.500"/></svg>')
+    panel.text(left + wide / 2, top + 29, "Enter the office", 16, "bold", PAPER, "middle")
+    return panel
+
+
 FACTS = [
     ("Verix AI", "Co-founder"),
     ("iCon Studio, Egypt", "AR/VR and full-stack, Sep to Oct 2026"),
@@ -430,6 +456,7 @@ BUTTONS = {
 
 if __name__ == "__main__":
     both("hero", hero)
+    both("office", office)
     both("about", about)
     both("cases", strip, "The case files", "Six projects, each one built around a question.")
     for key, item in CASES.items():

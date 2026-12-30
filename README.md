@@ -1,7 +1,11 @@
 <!-- Written by panels/readme.py. Edit that file, then run it again. -->
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="VISHNU in violet neon over a wet Chennai street at night. A mime in a trench coat and fedora waits under an umbrella. He never speaks. The evidence does."></picture>
+<a href="https://v1shnuuu.github.io/V1shnuuu/"><picture><source media="(max-width: 700px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="VISHNU in violet neon over a wet Chennai street at night. A mime in a trench coat and fedora waits under an umbrella. He never speaks. The evidence does."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://v1shnuuu.github.io/V1shnuuu/"><picture><source media="(max-width: 700px)" srcset="assets/office-mobile.svg"><img src="assets/office.svg" width="100%" alt="Step inside the office. It&#x27;s a real 3D room. Look around, open a case and play with the evidence. Opens the interactive website."></picture></a>
 </p>
 
 <p align="center">
@@ -184,7 +188,7 @@
 <br>
 
 <p align="center">
-<picture><source media="(max-width: 700px)" srcset="assets/city-mobile.svg"><img src="assets/city.svg" width="100%" alt="Who left the lights on? 318 contributions in the last year, on 61 days. The brightest window is 21 Jul, with 18."></picture>
+<picture><source media="(max-width: 700px)" srcset="assets/city-mobile.svg"><img src="assets/city.svg" width="100%" alt="Who left the lights on? 320 contributions in the last year, on 61 days. The brightest window is 21 Jul, with 18."></picture>
 </p>
 
 <p align="center">
