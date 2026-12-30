@@ -6,6 +6,7 @@ from svgkit import ROOT
 
 NARROWER = 'width="94%"'
 GITHUB = "https://github.com/V1shnuuu"
+SITE = "https://v1shnuuu.github.io/V1shnuuu/"
 LINKS = {
     "linkedin": "https://www.linkedin.com/in/thevishnupriyan/", "email": "mailto:vishnupriyan.dev@gmail.com",
     "leetcode": "https://leetcode.com/u/V1shnuuu/", "x": "https://x.com/Vishnu_gleam", "cases": "#user-content-cases", "chain": "#user-content-chain",
@@ -82,7 +83,8 @@ def readme():
     rows = "\n".join(f"| **[{name}]({GITHUB}/{repo})** | {line} |" for name, repo, line in MORE)
     return "\n\n".join([
         "<!-- Written by panels/readme.py. Edit that file, then run it again. -->",
-        centered(picture("hero")),
+        centered(linked(SITE, picture("hero"))),
+        centered(linked(SITE, picture("office"))),
         centered(picture("about")),
         buttons("linkedin", "email", "leetcode", "cases", "chain"),
         '<a name="cases"></a>',
