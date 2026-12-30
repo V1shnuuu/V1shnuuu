@@ -222,30 +222,42 @@ def coin_stack(x, y, z, count, metal, random, radius=0.095):
     return parts
 
 
-def scales(width, samples):
-    """Tuladhara: "one who holds the balance"."""
-    desk(width, samples)
-    random = kit.rng(4)
-    brass = material((0.90, 0.56, 0.20), rough=0.18, metal=1.0)
-    violet = material((0.36, 0.12, 0.95), rough=0.2, metal=0.9, coat=0.6)
-    lathe([(0, 0), (0.36, 0), (0.37, 0.03), (0.33, 0.07), (0.20, 0.10), (0.09, 0.15), (0.045, 0.22), (0.032, 0.40), (0.060, 0.44), (0.032, 0.48), (0.026, 1.18), (0.055, 1.22), (0.050, 1.28), (0.018, 1.32), (0.030, 1.36), (0.0, 1.41)], brass)
-    tilt = math.radians(9)
+def balance(tilt, random, brass, violet):
+    """A pair of scales. Returns the stand, the beam, and each pan with the point it hangs from."""
+    stand = lathe([(0, 0), (0.36, 0), (0.37, 0.03), (0.33, 0.07), (0.20, 0.10), (0.09, 0.15), (0.045, 0.22), (0.032, 0.40), (0.060, 0.44), (0.032, 0.48), (0.026, 1.18), (0.055, 1.22), (0.050, 1.28), (0.018, 1.32), (0.030, 1.36), (0.0, 1.41)], brass)
     reach = 0.72
     pivot = (0, 0, 1.25)
     ends = [(-reach * math.cos(tilt), 0, 1.25 + reach * math.sin(tilt)), (reach * math.cos(tilt), 0, 1.25 - reach * math.sin(tilt))]
-    tube([ends[0], (-0.36, 0, 1.25 + 0.36 * math.sin(tilt) + 0.045), pivot, (0.36, 0, 1.25 - 0.36 * math.sin(tilt) + 0.045), ends[1]], 0.020, brass, radii=[0.7, 1, 1.5, 1, 0.7])
+    beam = [tube([ends[0], (-0.36, 0, 1.25 + 0.36 * math.sin(tilt) + 0.045), pivot, (0.36, 0, 1.25 - 0.36 * math.sin(tilt) + 0.045), ends[1]], 0.020, brass, radii=[0.7, 1, 1.5, 1, 0.7])]
+    pans = []
     for (x, y, z), metal, count in zip(ends, (violet, brass), (3, 6)):
-        ball(0.030, (x, y, z), brass)
-        drop = 0.66
+        beam.append(ball(0.030, (x, y, z), brass))
+        drop, pan = 0.66, []
         for k in range(3):
             a = 2 * math.pi * k / 3 + 0.5
-            tube([(x, y, z), (x + 0.27 * math.cos(a), y + 0.27 * math.sin(a), z - drop)], 0.0045, brass, straight=True)
-        lathe([(0, -0.055), (0.12, -0.048), (0.22, -0.020), (0.285, 0.018), (0.290, 0.022), (0.283, 0.024), (0.21, -0.010), (0.11, -0.036), (0, -0.042)], brass, (x, y, z - drop))
-        coin_stack(x - 0.07, y - 0.05, z - drop - 0.036, count, metal, random)
-        coin_stack(x + 0.10, y + 0.05, z - drop - 0.032, max(1, count - 2), metal, random)
+            pan.append(tube([(x, y, z), (x + 0.27 * math.cos(a), y + 0.27 * math.sin(a), z - drop)], 0.0045, brass, straight=True))
+        pan.append(lathe([(0, -0.055), (0.12, -0.048), (0.22, -0.020), (0.285, 0.018), (0.290, 0.022), (0.283, 0.024), (0.21, -0.010), (0.11, -0.036), (0, -0.042)], brass, (x, y, z - drop)))
+        pan += coin_stack(x - 0.07, y - 0.05, z - drop - 0.036, count, metal, random)
+        pan += coin_stack(x + 0.10, y + 0.05, z - drop - 0.032, max(1, count - 2), metal, random)
+        pans.append(((x, y, z), pan))
+    return stand, beam, pans
+
+
+def scales(width, samples):
+    """Tuladhara: "one who holds the balance"."""
+    desk(width, samples)
+    brass = material((0.90, 0.56, 0.20), rough=0.18, metal=1.0)
+    violet = material((0.36, 0.12, 0.95), rough=0.2, metal=0.9, coat=0.6)
+    balance(math.radians(9), kit.rng(4), brass, violet)
     for x, y in ((-0.62, -0.55), (-0.42, -0.66), (0.58, -0.62)):
         cylinder(0.095, 0.022, (x, y, 0.012), violet if x < 0 else brass, bevel=0.004)
     camera((0.55, -4.0, 1.25), (0, 0, 0.67), 54, focus=(0, 0, 0.8), fstop=2.0)
+
+
+def crystal_ball(brass):
+    glass = material((0.97, 0.95, 1.0), rough=0.0, glass=1.0, ior=1.20)
+    globe = ball(0.56, (0, 0, 0.80), glass)
+    return globe, lathe([(0, 0), (0.44, 0), (0.45, 0.04), (0.38, 0.08), (0.24, 0.13), (0.22, 0.20), (0.30, 0.27), (0.36, 0.33), (0.34, 0.35), (0.20, 0.28), (0, 0.26)], brass)
 
 
 def oracle(width, samples):
@@ -253,9 +265,7 @@ def oracle(width, samples):
     desk(width, samples)
     random = kit.rng(9)
     brass = material((0.90, 0.56, 0.20), rough=0.2, metal=1.0)
-    glass = material((0.97, 0.95, 1.0), rough=0.0, glass=1.0, ior=1.20)
-    ball(0.56, (0, 0, 0.80), glass)
-    lathe([(0, 0), (0.44, 0), (0.45, 0.04), (0.38, 0.08), (0.24, 0.13), (0.22, 0.20), (0.30, 0.27), (0.36, 0.33), (0.34, 0.35), (0.20, 0.28), (0, 0.26)], brass)
+    crystal_ball(brass)
     hot, warm, cool = glow((1.0, 0.01, 0.06), 3.2), glow((1.0, 0.20, 0.02), 2.2), glow((0.36, 0.08, 1.0), 2.4)
     nodes = []
     for i in range(74):
@@ -277,41 +287,48 @@ def oracle(width, samples):
     camera((0.35, -4.0, 1.35), (0, 0, 0.60), 56, focus=(0, -0.4, 0.8), fstop=2.2)
 
 
-def invoices(width, samples):
-    """DuePilot: a pile of unpaid bills and a clock."""
-    desk(width, samples)
-    random = kit.rng(21)
+def bill_pile(random):
+    pile = []
+    for i in range(26):
+        pile.append(cube((0.72, 0.98, 0.006), (-0.58 + random.uniform(-0.05, 0.05), 0.02 + random.uniform(-0.05, 0.05), 0.004 + i * 0.0105), material((0.62 + random.uniform(-0.1, 0.1), 0.55, 0.46), rough=0.9), rotation=(0, 0, random.uniform(-0.22, 0.22))))
+    pile.append(sheet("INVOICE\n\nBalance due\n30 days late", (-0.60, -0.02, 0.284), math.radians(7), (0.72, 0.98), "OVERDUE"))
+    return pile
+
+
+def alarm_clock():
+    """Returns the clock and its three hands, all centred on the dial."""
     enamel = material((0.30, 0.08, 0.80), rough=0.2, coat=0.8)
     brass = material((0.90, 0.56, 0.20), rough=0.2, metal=1.0)
     ink = material((0.02, 0.015, 0.03), rough=0.4)
-    for i in range(26):
-        cube((0.72, 0.98, 0.006), (-0.58 + random.uniform(-0.05, 0.05), 0.02 + random.uniform(-0.05, 0.05), 0.004 + i * 0.0105), material((0.62 + random.uniform(-0.1, 0.1), 0.55, 0.46), rough=0.9), rotation=(0, 0, random.uniform(-0.22, 0.22)))
-    sheet("INVOICE\n\nBalance due\n30 days late", (-0.60, -0.02, 0.284), math.radians(7), (0.72, 0.98), "OVERDUE")
     face = [cylinder(0.44, 0.24, (0, 0, 0), enamel, (math.pi / 2, 0, 0), 0.03), torus(0.42, 0.030, (0, -0.12, 0), brass, (math.pi / 2, 0, 0)),
             cylinder(0.395, 0.02, (0, -0.122, 0), material((0.92, 0.86, 0.76), rough=0.5, emit=0.12), (math.pi / 2, 0, 0))]
     for hour in range(12):
         a = math.pi / 6 * hour
         long = 0.075 if hour % 3 == 0 else 0.040
         face.append(cube((0.016 if hour % 3 == 0 else 0.010, 0.008, long), (0.335 * math.sin(a), -0.136, 0.335 * math.cos(a)), ink, rotation=(0, a, 0)))
+    hands = []
     for angle, length, thick in ((math.radians(-32), 0.20, 0.026), (math.radians(-6), 0.30, 0.018)):
-        face.append(cube((thick, 0.010, length), (math.sin(angle) * length / 2, -0.142, math.cos(angle) * length / 2), ink, 0.004, (0, angle, 0)))
-    face.append(cube((0.008, 0.008, 0.30), (0.10, -0.150, -0.11), material((0.9, 0.02, 0.08), rough=0.3), rotation=(0, math.radians(138), 0)))
+        hands.append(cube((thick, 0.010, length), (math.sin(angle) * length / 2, -0.142, math.cos(angle) * length / 2), ink, 0.004, (0, angle, 0)))
+    hands.append(cube((0.008, 0.008, 0.30), (0.10, -0.150, -0.11), material((0.9, 0.02, 0.08), rough=0.3), rotation=(0, math.radians(138), 0)))
     face.append(ball(0.026, (0, -0.146, 0), brass))
     for side in (-1, 1):
         face.append(lathe([(0.0, 0.11), (0.08, 0.10), (0.135, 0.05), (0.150, 0.0), (0.140, 0.0), (0.0, 0.08)], brass, (side * 0.24, 0, 0.42), rotation=(0, side * math.radians(28), 0)))
         face.append(tube([(side * 0.18, 0, 0.36), (side * 0.24, 0, 0.44)], 0.018, brass, straight=True))
         face.append(tube([(side * 0.22, 0, -0.36), (side * 0.30, 0, -0.50)], 0.026, brass, straight=True))
     face.append(torus(0.075, 0.012, (0, 0, 0.60), brass, (math.pi / 2, 0, 0)))
-    parent(face, (0.52, 0.10, 0.52), (0, 0, math.radians(-12)))
+    return face, hands
+
+
+def invoices(width, samples):
+    """DuePilot: a pile of unpaid bills and a clock."""
+    desk(width, samples)
+    bill_pile(kit.rng(21))
+    face, hands = alarm_clock()
+    parent(face + hands, (0.52, 0.10, 0.52), (0, 0, math.radians(-12)))
     camera((0.25, -3.7, 1.85), (-0.02, 0, 0.43), 58, focus=(0.4, -0.1, 0.5), fstop=2.2)
 
 
-def padlock(width, samples):
-    """Credora: a claim stays locked until the evidence opens it."""
-    desk(width, samples)
-    steel = material((0.55, 0.52, 0.62), rough=0.18, metal=1.0)
-    brass = material((0.92, 0.56, 0.18), rough=0.2, metal=1.0)
-    ink = material((0.01, 0.008, 0.015), rough=0.4)
+def ledger(brass):
     leather = material((0.10, 0.03, 0.22), rough=0.45, coat=0.2, bump=0.2, bump_scale=70)
     paper = material((0.78, 0.70, 0.56), rough=0.9)
     book = [cube((1.55, 1.15, 0.03), (0, 0, 0.018), leather, 0.01), cube((1.46, 1.08, 0.15), (0.02, 0, 0.108), paper), cube((1.55, 1.15, 0.03), (0, 0, 0.198), leather, 0.01),
@@ -319,13 +336,28 @@ def padlock(width, samples):
     for x in (-0.66, 0.66):
         for y in (-0.46, 0.46):
             book.append(cube((0.17, 0.17, 0.036), (x, y, 0.200), brass, 0.012))
-    parent(book, (0, 0.05, 0), (0, 0, math.radians(7)))
+    return book
+
+
+def lock_parts(brass):
+    """Returns the body, the glowing ring around the keyhole, and the shackle."""
+    steel = material((0.55, 0.52, 0.62), rough=0.18, metal=1.0)
+    ink = material((0.01, 0.008, 0.015), rough=0.4)
     lock = [cube((0.66, 0.24, 0.56), (0, 0, 0.28), brass, 0.07), cube((0.50, 0.012, 0.40), (0, -0.122, 0.28), material((0.75, 0.42, 0.13), rough=0.35, metal=1.0), 0.03)]
-    lock.append(tube([(-0.20, 0, 0.50), (-0.20, 0, 0.78), (-0.115, 0, 0.93), (0.0, 0, 0.975), (0.115, 0, 0.93), (0.20, 0, 0.78), (0.20, 0, 0.50)], 0.048, steel))
+    shackle = tube([(-0.20, 0, 0.50), (-0.20, 0, 0.78), (-0.115, 0, 0.93), (0.0, 0, 0.975), (0.115, 0, 0.93), (0.20, 0, 0.78), (0.20, 0, 0.50)], 0.048, steel)
     lock.append(cylinder(0.060, 0.02, (0, -0.130, 0.32), ink, (math.pi / 2, 0, 0)))
     lock.append(cube((0.045, 0.02, 0.16), (0, -0.130, 0.22), ink, 0.008))
-    lock.append(torus(0.075, 0.010, (0, -0.132, 0.32), glow((0.50, 0.08, 1.0), 3), (math.pi / 2, 0, 0)))
-    parent(lock, (0.02, 0.05, 0.215), (0, 0, math.radians(-14)))
+    ring = torus(0.075, 0.010, (0, -0.132, 0.32), glow((0.50, 0.08, 1.0), 3), (math.pi / 2, 0, 0))
+    return lock, ring, shackle
+
+
+def padlock(width, samples):
+    """Credora: a claim stays locked until the evidence opens it."""
+    desk(width, samples)
+    brass = material((0.92, 0.56, 0.18), rough=0.2, metal=1.0)
+    parent(ledger(brass), (0, 0.05, 0), (0, 0, math.radians(7)))
+    lock, ring, shackle = lock_parts(brass)
+    parent([*lock, ring, shackle], (0.02, 0.05, 0.215), (0, 0, math.radians(-14)))
     key = [torus(0.10, 0.022, (0, 0, 0), brass), cylinder(0.018, 0.40, (0.29, 0, 0), brass, (0, math.pi / 2, 0)), cube((0.05, 0.10, 0.020), (0.43, 0.05, 0), brass, 0.004), cube((0.04, 0.075, 0.020), (0.36, 0.04, 0), brass, 0.004)]
     parent(key, (0.62, -0.74, 0.024), (0, 0, math.radians(20)))
     sheet("Already paid.\nPlease check.", (-0.70, -0.86, 0.004), math.radians(10), (0.74, 0.50), None, scale=0.078)
@@ -357,13 +389,16 @@ def heart_mesh(size, location, mat, rows=90, columns=120):
     return obj
 
 
+def heart_on_stand():
+    flesh = material((0.75, 0.004, 0.035), rough=0.14, coat=1.0, emit=0.06, emit_color=(1.0, 0.005, 0.05), subsurface=0.15)
+    brass = material((0.90, 0.56, 0.20), rough=0.2, metal=1.0)
+    return heart_mesh(0.40, (0, 0, 0.94), flesh), lathe([(0, 0), (0.34, 0), (0.35, 0.04), (0.24, 0.09), (0.06, 0.14), (0.035, 0.24), (0.035, 0.40), (0.075, 0.50), (0.12, 0.60), (0.0, 0.55)], brass)
+
+
 def heart(width, samples):
     """REV: a pulse kept going by strangers."""
     desk(width, samples)
-    flesh = material((0.75, 0.004, 0.035), rough=0.14, coat=1.0, emit=0.06, emit_color=(1.0, 0.005, 0.05), subsurface=0.15)
-    heart_mesh(0.40, (0, 0, 0.94), flesh)
-    brass = material((0.90, 0.56, 0.20), rough=0.2, metal=1.0)
-    lathe([(0, 0), (0.34, 0), (0.35, 0.04), (0.24, 0.09), (0.06, 0.14), (0.035, 0.24), (0.035, 0.40), (0.075, 0.50), (0.12, 0.60), (0.0, 0.55)], brass)
+    heart_on_stand()
     beat = [(-2.6, 0), (-0.95, 0), (-0.86, 0.10), (-0.77, 0), (-0.66, 0), (-0.58, -0.12), (-0.46, 0.52), (-0.34, -0.26), (-0.26, 0), (0.42, 0), (0.52, 0.10), (0.62, 0), (0.72, 0), (0.78, -0.12), (0.90, 0.52), (1.02, -0.26), (1.10, 0), (2.8, 0)]
     tube([(x, 0.75, 0.92 + z) for x, z in beat], 0.016, glow((1.0, 0.01, 0.12), 3.2), straight=True)
     light("AREA", (0, 0.72, 1.0), (0, 0, 0.9), 16, (1.0, 0.03, 0.15), 1.2)
@@ -374,29 +409,38 @@ def heart(width, samples):
     camera((0.3, -4.0, 1.55), (0.06, 0, 0.62), 52, focus=(0, -0.2, 0.9), fstop=2.2)
 
 
+def domino(random, ivory, pip):
+    """A standing tile that pivots on its leading bottom edge."""
+    w, d, h = 0.26, 0.070, 0.52
+    tile = [cube((d, w, h), (-d / 2, 0, h / 2), ivory, 0.014), cube((0.004, w * 0.78, 0.008), (-d - 0.001, 0, h / 2), pip), cube((0.004, w * 0.78, 0.008), (0.001, 0, h / 2), pip)]
+    for half in (0.27, 0.73):
+        for dy, dz in random.choice([[(0, 0)], [(-0.06, 0.06), (0.06, -0.06)], [(-0.06, 0.06), (0, 0), (0.06, -0.06)], [(-0.06, 0.06), (0.06, 0.06), (-0.06, -0.06), (0.06, -0.06)]]):
+            tile.append(ball(0.021, (-d, dy, h * half + dz), pip, (0.35, 1, 1)))
+    return tile
+
+
+def breaker(x, y):
+    """The glass shield that stops the fall."""
+    shield = material((0.45, 0.14, 1.0), rough=0.03, emit=0.28, emit_color=(0.42, 0.06, 1.0), glass=0.85, ior=1.1)
+    corners = [(x - 0.01, y - 0.43, 0.012), (x - 0.01, y + 0.43, 0.012), (x - 0.01, y + 0.43, 0.95), (x - 0.01, y - 0.43, 0.95)]
+    return [cube((0.045, 0.86, 0.94), (x - 0.01, y, 0.48), shield, 0.015), tube(corners, 0.014, glow((0.48, 0.07, 1.0), 4), straight=True, cyclic=True)]
+
+
 def dominoes(width, samples):
     """AEGIS: a chain reaction, stopped at the breaker."""
     desk(width, samples)
     ivory, pip = material((0.85, 0.80, 0.90), rough=0.25, coat=0.6), material((0.02, 0.01, 0.04), rough=0.3)
     random = kit.rng(3)
-    w, d, h = 0.26, 0.070, 0.52
     count, wall = 15, 9
     for i in range(count):
         x = -1.75 + i * 0.245
         y = 0.42 - 0.035 * (i - 7) ** 2 * 0.22
         if i == wall:
-            shield = material((0.45, 0.14, 1.0), rough=0.03, emit=0.28, emit_color=(0.42, 0.06, 1.0), glass=0.85, ior=1.1)
-            cube((0.045, 0.86, 0.94), (x - 0.01, y, 0.48), shield, 0.015)
-            corners = [(x - 0.01, y - 0.43, 0.012), (x - 0.01, y + 0.43, 0.012), (x - 0.01, y + 0.43, 0.95), (x - 0.01, y - 0.43, 0.95)]
-            tube(corners, 0.014, glow((0.48, 0.07, 1.0), 4), straight=True, cyclic=True)
+            breaker(x, y)
             light("POINT", (x + 0.1, y - 0.3, 0.6), (0, 0, 0), 10, (0.5, 0.15, 1.0), 0.2)
             continue
         lean = 0.0 if i > wall else math.radians(62 - 3.4 * i) if i < wall - 1 else math.radians(27)
-        tile = [cube((d, w, h), (-d / 2, 0, h / 2), ivory, 0.014), cube((0.004, w * 0.78, 0.008), (-d - 0.001, 0, h / 2), pip), cube((0.004, w * 0.78, 0.008), (0.001, 0, h / 2), pip)]
-        for half in (0.27, 0.73):
-            for dy, dz in random.choice([[(0, 0)], [(-0.06, 0.06), (0.06, -0.06)], [(-0.06, 0.06), (0, 0), (0.06, -0.06)], [(-0.06, 0.06), (0.06, 0.06), (-0.06, -0.06), (0.06, -0.06)]]):
-                tile.append(ball(0.021, (-d, dy, h * half + dz), pip, (0.35, 1, 1)))
-        parent(tile, (x, y, 0), (0, lean, 0))
+        parent(domino(random, ivory, pip), (x, y, 0), (0, lean, 0))
     camera((-1.65, -3.5, 1.55), (0.12, 0.2, 0.30), 50, focus=(0.35, 0.2, 0.4), fstop=2.2)
 
 
@@ -481,9 +525,8 @@ def gopuram(x, y, scale):
     parent(parts, (x, y, 0), (0, 0, 0), scale)
 
 
-def rooftop(width, samples):
-    kit.reset(width, int(width * 0.56), samples, 0.45)
-    kit.world_color((0.07, 0.025, 0.24), 0.16)
+def skyline():
+    """Chennai at night: tower blocks, a floodlit temple, the lighthouse and a full moon."""
     random = kit.rng(8)
     for x in range(-15, 17):
         if -4 < x < 2:
@@ -502,6 +545,22 @@ def rooftop(width, samples):
     ball(0.40, (3.6, 30, 10.62), glow((1.0, 0.86, 0.60), 12))
     lathe([(0.48, 0), (0.0, 0.45)], band, (3.6, 30, 10.95))
     ball(13.5, (33.5, 90, 27.5), glow((0.62, 0.42, 1.0), 0.85))
+
+
+def city_view(width, samples):
+    """What the detective sees from his window."""
+    kit.reset(width, int(width * 0.5625), samples, 0.35)
+    kit.world_color((0.07, 0.025, 0.24), 0.16)
+    skyline()
+    kit.fog(0.0065, size=(110, 90, 34), center=(0, 51, 14))
+    light("AREA", (0, 60, 6), (0, 20, 4), 6000, (0.42, 0.14, 1.0), 22)
+    camera((3.4, -9.0, 6.0), (4.9, 12, 7.9), 40)
+
+
+def rooftop(width, samples):
+    kit.reset(width, int(width * 0.56), samples, 0.45)
+    kit.world_color((0.07, 0.025, 0.24), 0.16)
+    skyline()
     slab = material((0.030, 0.022, 0.048), rough=0.22, bump=0.2, bump_scale=10)
     cube((30, 7, 0.4), (0, -0.4, 4.0), slab)
     cube((30, 0.28, 0.42), (0, 3.0, 4.38), slab, 0.03)
