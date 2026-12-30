@@ -22,6 +22,7 @@ def wardrobe():
 
 def striped():
     mat = material((1, 1, 1), rough=0.7)
+    mat.name = "stripes"
     tree = mat.node_tree
     coords = tree.nodes.new("ShaderNodeTexCoord")
     split = tree.nodes.new("ShaderNodeSeparateXYZ")
@@ -224,7 +225,9 @@ def head(mats, tilt=(0, 0, 0), wink=False):
     parts += fedora(mats)
     neck = cylinder(0.046, 0.12, (0, 0.010, -0.015), mats["skin"])
     parts.append(neck)
-    return parent(parts, (0, -0.012, 1.545), tilt, 1.12)
+    face = parent(parts, (0, -0.012, 1.545), tilt, 1.12)
+    face.name = "head"
+    return face
 
 
 def fedora(mats):
@@ -261,7 +264,9 @@ def fedora(mats):
     brim.modifiers.new("thickness", "SOLIDIFY").thickness = 0.005
     band = lathe([(0.1085, 0.002), (0.1115, 0.004), (0.1105, 0.034), (0.1070, 0.036)], mats["ribbon"], squash=1.19)
     band.scale = (0.945, 0.945, 1)
-    return [parent([dome, brim, band], (0, 0.004, 0.180), (math.radians(-3), math.radians(4), 0))]
+    hat = parent([dome, brim, band], (0, 0.004, 0.180), (math.radians(-3), math.radians(4), 0))
+    hat.name = "hat"
+    return [hat]
 
 
 def umbrella(mats, grip, lean=(0, 0, 0), radius=0.62):

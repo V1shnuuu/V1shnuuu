@@ -1,0 +1,366 @@
+{
+ "intro": "I build AI and blockchain tools that check a claim before anyone acts on it. Away from the keyboard I direct mime, where every idea has to be clear without a word.",
+ "facts": [
+  [
+   "Verix AI",
+   "Co-founder"
+  ],
+  [
+   "iCon Studio, Egypt",
+   "AR/VR and full-stack, Sep to Oct 2026"
+  ],
+  [
+   "Revature, Chennai",
+   "UI/UX, May to Jun 2025"
+  ],
+  [
+   "Chennai Institute of Technology",
+   "B.E. Computer Science, AI Center of Excellence, 2028"
+  ],
+  [
+   "LeetCode",
+   "500+ problems solved"
+  ]
+ ],
+ "cases": {
+  "tuladhara": {
+   "number": "Case 01",
+   "field": "Remittance",
+   "name": "Tuladhara",
+   "ask": "Is this a fair rate?",
+   "copy": "Sends USDC on Stellar to family in Thailand. The sender sets the worst rate they will accept, and the contract refuses anything below it.",
+   "note": "Runs on testnet. The baht payout is simulated.",
+   "chips": [
+    "React",
+    "TypeScript",
+    "Rust",
+    "Soroban"
+   ],
+   "links": [
+    {
+     "title": "Live demo",
+     "url": "https://tuladhara.vercel.app/"
+    },
+    {
+     "title": "Watch the video",
+     "url": "https://youtu.be/zOD0Uz90a98"
+    },
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/Tuladhara"
+    }
+   ]
+  },
+  "fever": {
+   "number": "Case 02",
+   "field": "Public health",
+   "name": "Fever Oracle",
+   "ask": "Where does it spread next?",
+   "copy": "A team prototype that brings outbreak signals and patient risk scores into one dashboard.",
+   "note": "Top 15, Micro Labs Fever Hackathon",
+   "chips": [
+    "Python",
+    "Flask",
+    "Kafka",
+    "React"
+   ],
+   "links": [
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/Fever_Oracle"
+    }
+   ]
+  },
+  "credora": {
+   "number": "Case 03",
+   "field": "Finance",
+   "name": "Credora",
+   "ask": "Did they really pay?",
+   "copy": "Checks what a buyer says about an overdue invoice against the bank statement, then drafts the reply.",
+   "note": "Prototype, fictional data",
+   "chips": [
+    "TypeScript",
+    "Next.js",
+    "Claude"
+   ],
+   "links": [
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/Credora"
+    }
+   ]
+  },
+  "duepilot": {
+   "number": "Case 04",
+   "field": "Finance",
+   "name": "DuePilot",
+   "ask": "Who do you chase first?",
+   "copy": "Ranks unpaid invoices by payment history, says why, and cancels reminders once a bill is paid.",
+   "note": "Sandbox, simulated payments",
+   "chips": [
+    "TypeScript",
+    "Node.js",
+    "SQLite"
+   ],
+   "links": [
+    {
+     "title": "Live demo",
+     "url": "https://duepilot.fly.dev"
+    },
+    {
+     "title": "Watch the video",
+     "url": "https://youtu.be/mxuY0GHUWfI"
+    },
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/DuePilot"
+    }
+   ]
+  },
+  "rev": {
+   "number": "Case 05",
+   "field": "Emergency care",
+   "name": "REV",
+   "ask": "What if there's no signal?",
+   "copy": "A CPR coach whose core works offline. I extended yogesh4216's original app with AI triage and more.",
+   "note": "Prototype. Always call for help first",
+   "chips": [
+    "Flutter",
+    "Dart",
+    "Edge AI"
+   ],
+   "links": [
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/REV"
+    }
+   ]
+  },
+  "aegis": {
+   "number": "Case 06",
+   "field": "DeFi",
+   "name": "AEGIS",
+   "ask": "Who falls next?",
+   "copy": "Maps how one crash spreads between DeFi protocols, then slows forced selling. Withdrawals stay open.",
+   "note": "Tested against mock protocols",
+   "chips": [
+    "Solidity",
+    "TypeScript"
+   ],
+   "links": [
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/AEGIS"
+    }
+   ]
+  }
+ },
+ "blocks": [
+  {
+   "number": "Block 01",
+   "field": "BNB Chain",
+   "name": "EvoArena",
+   "ask": "Can an agent run a market?",
+   "copy": "AI agents compete to tune a token exchange. The contracts cap every change they can make and slash bad behaviour.",
+   "note": "Team project",
+   "chips": [
+    "Solidity",
+    "Next.js",
+    "Node.js"
+   ],
+   "links": [
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/EvoArena"
+    }
+   ],
+   "color": "#ffb45e",
+   "commit": "abb79010dfa8"
+  },
+  {
+   "number": "Block 02",
+   "field": "Stellar",
+   "name": "CirclePact",
+   "ask": "Can friends save without a banker?",
+   "copy": "A savings circle run by a contract. Everyone pays in each round, and the pot goes to one member at a time.",
+   "note": "Testnet prototype",
+   "chips": [
+    "Rust",
+    "Soroban",
+    "Next.js"
+   ],
+   "links": [
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/Orange"
+    }
+   ],
+   "color": "#86d4ff",
+   "commit": "ec8f69197995"
+  },
+  {
+   "number": "Block 03",
+   "field": "Midnight",
+   "name": "CipherNet",
+   "ask": "Can you prove it without showing it?",
+   "copy": "Checks that a credential is valid with a zero-knowledge proof, so nobody sees what is written on it.",
+   "note": "Prototype. The demo is simulated",
+   "chips": [
+    "Compact",
+    "TypeScript",
+    "Next.js"
+   ],
+   "links": [
+    {
+     "title": "Live demo",
+     "url": "https://cipher-net-eight.vercel.app/"
+    },
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/CipherNet"
+    }
+   ],
+   "color": "#ff9dc9",
+   "commit": "9e6bea3a429e"
+  },
+  {
+   "number": "Block 04",
+   "field": "Polygon",
+   "name": "Praxis Protocol",
+   "ask": "Who answers for an AI agent?",
+   "copy": "An agent posts a bond and records a hash of each decision. Break its own policy and it can lose the bond.",
+   "note": "Prototype, not deployed yet",
+   "chips": [
+    "Solidity",
+    "Python"
+   ],
+   "links": [
+    {
+     "title": "Read the code",
+     "url": "https://github.com/V1shnuuu/praxis-protocol"
+    }
+   ],
+   "color": "#c9a2ff",
+   "commit": "dfd8ebd23c95"
+  }
+ ],
+ "questions": [
+  {
+   "key": "credora",
+   "project": "Credora",
+   "ask": "The buyer's bank reference is real, but the amount is lower than they said. Is the claim proven?",
+   "truth": "No",
+   "why": "A real reference is not enough. If the bank shows a different amount from the one the buyer gave, Credora marks the claim contradicted.",
+   "proof": {
+    "title": "The rule that compares the amounts",
+    "url": "https://github.com/V1shnuuu/Credora/blob/95acfad51c47ca1f7a7243869fba09deb2a646fb/lib/settle.ts#L135-L136"
+   }
+  },
+  {
+   "key": "tuladhara",
+   "project": "Tuladhara",
+   "ask": "An offer is a fraction worse than your limit. Can the payment still go through?",
+   "truth": "No",
+   "why": "There is no rounding up and no override. Past your limit, the contract returns SpreadExceeded and the payment stops.",
+   "proof": {
+    "title": "The check in the contract",
+    "url": "https://github.com/V1shnuuu/Tuladhara/blob/0e7c6c645b88d57ce929885556020539b1b5752d/contracts/rate_guard/src/lib.rs#L136-L149"
+   }
+  },
+  {
+   "key": "aegis",
+   "project": "AEGIS",
+   "ask": "Markets hit the highest stress level. Can you still take your money out?",
+   "truth": "Yes",
+   "why": "AEGIS may slow new borrowing, but never withdrawals. One test runs through all four stress levels and checks that people can still get out.",
+   "proof": {
+    "title": "The withdrawal test",
+    "url": "https://github.com/V1shnuuu/AEGIS/blob/3af490a6ba1f56f24a7d5a01238c22021b1c428a/packages/contracts/test/integration/CircuitBreaker.t.sol#L45-L100"
+   }
+  },
+  {
+   "key": "sentinel",
+   "project": "Sentinel",
+   "ask": "A column was renamed three steps upstream. Can you tell that your model is affected?",
+   "truth": "Yes",
+   "why": "Sentinel walks the data lineage up to three hops from the model, compares each table with its saved schema, and names the path to the break.",
+   "proof": {
+    "title": "The walk upstream",
+    "url": "https://github.com/V1shnuuu/Sentinel/blob/0345dc9f1b49ef41cef60761c99b8ddd804d53e5/sentinel/lineage.py#L48-L86"
+   }
+  }
+ ],
+ "board": {
+  "AI": [
+   "Python",
+   "PyTorch"
+  ],
+  "Interface": [
+   "Next.js",
+   "React",
+   "TypeScript",
+   "Tailwind",
+   "Figma"
+  ],
+  "Blockchain": [
+   "Solidity",
+   "Rust",
+   "Ethereum",
+   "BNB Chain",
+   "Stellar",
+   "Ethers.js",
+   "wagmi"
+  ],
+  "Backend": [
+   "Node.js",
+   "FastAPI",
+   "PostgreSQL",
+   "MongoDB"
+  ],
+  "Tools": [
+   "Git",
+   "GitHub",
+   "Vercel",
+   "Netlify"
+  ]
+ },
+ "archive": [
+  {
+   "name": "Sentinel",
+   "url": "https://github.com/V1shnuuu/Sentinel",
+   "copy": "Spots data changes that would quietly break an ML model, then drafts the fix."
+  },
+  {
+   "name": "Verbatim",
+   "url": "https://github.com/V1shnuuu/Verbatim",
+   "copy": "Checks every claim in a draft against the sources you give it."
+  },
+  {
+   "name": "Dental Appointment",
+   "url": "https://github.com/V1shnuuu/Dental-Appointment",
+   "copy": "Booking app with patient, dentist and admin dashboards."
+  }
+ ],
+ "contact": [
+  {
+   "title": "LinkedIn",
+   "url": "https://www.linkedin.com/in/thevishnupriyan/"
+  },
+  {
+   "title": "Email",
+   "url": "mailto:vishnupriyan.dev@gmail.com"
+  },
+  {
+   "title": "LeetCode",
+   "url": "https://leetcode.com/u/V1shnuuu/"
+  },
+  {
+   "title": "Twitter / X",
+   "url": "https://x.com/Vishnu_gleam"
+  },
+  {
+   "title": "GitHub",
+   "url": "https://github.com/V1shnuuu"
+  }
+ ]
+}
